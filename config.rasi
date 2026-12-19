@@ -1,0 +1,9 @@
+configuration {
+    show-icons: true;
+    modes: "run,drun,ssh,window";
+    kb-mode-next: "Shift+Right,ISO_Left_Tab";
+    kb-mode-previous: "Shift+Left";
+    kb-element-prev: "";
+}
+
+@theme "/usr/share/rofi/themes/material.rasi"
